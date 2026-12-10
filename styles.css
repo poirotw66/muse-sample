@@ -169,3 +169,5 @@ footer{border-top:2px solid var(--ink);padding:36px 0 48px;background:var(--ink)
 .hero-video{margin:0 0 14px;border:3px solid var(--ink);border-radius:20px;overflow:hidden;background:#fff;box-shadow:6px 6px 0 var(--orange)}
 .hero-video video{width:100%;aspect-ratio:1;object-fit:cover;display:block}
 .hero-video figcaption{padding:8px 12px;font-weight:700;font-size:14px;border-top:2px solid var(--ink)}
+
+.hero-form video{width:100%;aspect-ratio:1;object-fit:cover;display:block}
