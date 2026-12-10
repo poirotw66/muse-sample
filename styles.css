@@ -154,3 +154,12 @@ footer{border-top:2px solid var(--ink);padding:36px 0 48px;background:var(--ink)
 .video-card figcaption b{display:block;font-size:17px}
 .video-card figcaption span{color:var(--muted);font-size:13px}
 @media(max-width:820px){.forms-grid{grid-template-columns:repeat(2,1fr)}.videos-grid{grid-template-columns:1fr 1fr}}
+
+/* hero forms grid */
+.hero-forms{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.hero-form{margin:0;border:3px solid var(--ink);border-radius:20px;overflow:hidden;background:#fff;box-shadow:6px 6px 0 var(--orange)}
+.hero-form img{width:100%;aspect-ratio:1;object-fit:cover;display:block}
+.hero-form figcaption{padding:8px 12px;font-weight:700;font-size:14px;border-top:2px solid var(--ink);background:#fff}
+.video-card img{width:100%;aspect-ratio:1;object-fit:cover;display:block;background:#000}
+.videos-grid{grid-template-columns:repeat(5,1fr)}
+@media(max-width:820px){.videos-grid{grid-template-columns:1fr 1fr}}
